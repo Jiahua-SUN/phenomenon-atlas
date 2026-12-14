@@ -6,4 +6,4 @@ The BGE-M3 model is from [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3). Its 
 
 Python and the packages installed by the launcher retain their respective licenses. The launcher downloads uv from Astral's versioned installer. The full model and data package is separate from any later source repository release. The original Atlas application code is licensed under GPL-3.0-only, as provided in the root LICENSE file. This license does not relicense third-party software, the retrieval model, podcast excerpts, paper content or other research data.
 
-© 2026 Phenomenon Atlas. Original application code is licensed under GPL-3.0-only.
+© 2026 Phenomenon Atlas. Original application code is licensed under GPL-3.0-only. Atlas Data is not covered by the GPL. See DATA_LICENSE.md.

@@ -113,4 +113,10 @@ See `THIRD_PARTY_NOTICES.md` for the scope of third-party content and the model 
 
 ## License
 
-The original Atlas application code is licensed under the GNU General Public License, version 3 (GPL-3.0-only). See [LICENSE](LICENSE) for the full terms. Third-party software, the retrieval model, podcast excerpts and paper content retain their respective licenses and rights. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Atlas has two parts with different terms.
+
+**Application code.** The original application code in this repository is licensed under the GNU General Public License, version 3 (GPL-3.0-only). See [LICENSE](LICENSE).
+
+**Atlas Data.** The runtime files that the launcher downloads are not covered by the GPL. These are `site-data-20261030.zip`, `retrieval-model-20261030.zip` and any later runtime file. Atlas Data means the topic structure, topic labels, research questions, relevance scores, excerpt selections, paper matches, vectors and their arrangement. Atlas Data is © 2026 Phenomenon Atlas. All rights reserved. You may use it only as described in [DATA_LICENSE.md](DATA_LICENSE.md).
+
+**Third-party content.** Podcast excerpts, paper titles, abstracts and the retrieval model belong to their owners. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
