@@ -1,5 +1,7 @@
 # Phenomenon Atlas
 
+> **Purpose:** This repository was made only for the peer review of a journal submission. It is not a product release. It is not maintained for any other use.
+
 This reviewer edition runs the website on your own computer. The repository contains the application. Its launcher downloads the pinned runtime data, transcript excerpts and BGE-M3 retrieval model from downloads.phenomenon.page. You do not need the public Atlas website or an Atlas account.
 
 To download the application, open the repository's main page and select **Code → Download ZIP**. Extract the ZIP before starting Atlas.
